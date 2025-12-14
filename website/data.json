@@ -1,0 +1,611 @@
+{
+  "count": 42,
+  "communityPoints": 6518,
+  "residents": [
+    {
+      "name": "Mark Jensen",
+      "greenPoints": 200,
+      "personalPoints": 460,
+      "birthday": "01-01-1988",
+      "greenActions": [
+        {
+          "name": "Ate vegan for a week",
+          "description": "Followed a fully vegan diet for 7 days (no meat, dairy, or eggs).",
+          "points": 80,
+          "day": "14-12-2025"
+        }
+      ]
+    },
+    {
+      "name": "Zoe Alvarez",
+      "greenPoints": 200,
+      "personalPoints": 140,
+      "birthday": "02-02-1989"
+    },
+    {
+      "name": "Marcus Reed",
+      "greenPoints": 160,
+      "personalPoints": 310,
+      "birthday": "03-03-1990"
+    },
+    {
+      "name": "Sarah Coleman",
+      "greenPoints": 120,
+      "personalPoints": 180,
+      "birthday": "04-04-1991"
+    },
+    {
+      "name": "Aisha Khan",
+      "greenPoints": 210,
+      "personalPoints": 260,
+      "birthday": "05-05-1992"
+    },
+    {
+      "name": "Liam Walker",
+      "greenPoints": 90,
+      "personalPoints": 150,
+      "birthday": "06-06-1993"
+    },
+    {
+      "name": "Noah Brooks",
+      "greenPoints": 130,
+      "personalPoints": 220,
+      "birthday": "07-07-1994"
+    },
+    {
+      "name": "Emma Turner",
+      "greenPoints": 230,
+      "personalPoints": 200,
+      "birthday": "08-08-1995",
+      "greenActions": [
+        {
+          "name": "Energy saving week",
+          "description": "Reduced electricity use for a week (turned off lights, unplugged devices, avoided standby).",
+          "points": 45,
+          "day": "14-12-2025"
+        },
+        {
+          "name": "Meat-free day",
+          "description": "Ate no meat for a full day (vegetarian meals only).",
+          "points": 15,
+          "day": "14-12-2025"
+        }
+      ]
+    },
+    {
+      "name": "Olivia Hayes",
+      "greenPoints": 140,
+      "personalPoints": 190,
+      "birthday": "09-09-1996"
+    },
+    {
+      "name": "Mia Patel",
+      "greenPoints": 155,
+      "personalPoints": 175,
+      "birthday": "10-10-1997"
+    },
+    {
+      "name": "Ethan Nguyen",
+      "greenPoints": 110,
+      "personalPoints": 160,
+      "birthday": "11-11-1998"
+    },
+    {
+      "name": "Ava Martin",
+      "greenPoints": 185,
+      "personalPoints": 230,
+      "birthday": "12-12-1999"
+    },
+    {
+      "name": "Sophia Rossi",
+      "greenPoints": 195,
+      "personalPoints": 280,
+      "birthday": "13-01-2000"
+    },
+    {
+      "name": "Isabella Costa",
+      "greenPoints": 145,
+      "personalPoints": 210,
+      "birthday": "14-02-2001"
+    },
+    {
+      "name": "Amir Haddad",
+      "greenPoints": 125,
+      "personalPoints": 170,
+      "birthday": "15-03-2002"
+    },
+    {
+      "name": "Nora Berg",
+      "greenPoints": 115,
+      "personalPoints": 155,
+      "birthday": "16-04-1988"
+    },
+    {
+      "name": "Lucas Meyer",
+      "greenPoints": 175,
+      "personalPoints": 245,
+      "birthday": "17-05-1989"
+    },
+    {
+      "name": "Leah Novak",
+      "greenPoints": 165,
+      "personalPoints": 235,
+      "birthday": "18-06-1990"
+    },
+    {
+      "name": "Hana Sato",
+      "greenPoints": 205,
+      "personalPoints": 300,
+      "birthday": "19-07-1991"
+    },
+    {
+      "name": "Jonas Lind",
+      "greenPoints": 95,
+      "personalPoints": 120,
+      "birthday": "20-08-1992"
+    },
+    {
+      "name": "Chloe Parker",
+      "greenPoints": 135,
+      "personalPoints": 185,
+      "birthday": "21-09-1993"
+    },
+    {
+      "name": "Ben Wright",
+      "greenPoints": 105,
+      "personalPoints": 145,
+      "birthday": "22-10-1994"
+    },
+    {
+      "name": "Yara Nasser",
+      "greenPoints": 190,
+      "personalPoints": 265,
+      "birthday": "23-11-1995"
+    },
+    {
+      "name": "Daniel Kim",
+      "greenPoints": 150,
+      "personalPoints": 205,
+      "birthday": "24-12-1996"
+    },
+    {
+      "name": "Priya Desai",
+      "greenPoints": 180,
+      "personalPoints": 240,
+      "birthday": "25-01-1997"
+    },
+    {
+      "name": "Oscar Silva",
+      "greenPoints": 98,
+      "personalPoints": 130,
+      "birthday": "26-02-1998"
+    },
+    {
+      "name": "Elena Petrova",
+      "greenPoints": 160,
+      "personalPoints": 210,
+      "birthday": "27-03-1999"
+    },
+    {
+      "name": "Tara Collins",
+      "greenPoints": 140,
+      "personalPoints": 180,
+      "birthday": "28-04-2000"
+    },
+    {
+      "name": "Grace Huang",
+      "greenPoints": 175,
+      "personalPoints": 225,
+      "birthday": "29-05-2001"
+    },
+    {
+      "name": "Omar Farouk",
+      "greenPoints": 185,
+      "personalPoints": 195,
+      "birthday": "30-06-2002",
+      "greenActions": [
+        {
+          "name": "Recycling sorted correctly",
+          "description": "Sorted recyclables correctly for the full week (paper, plastic, glass, metal).",
+          "points": 30,
+          "day": "14-12-2025"
+        }
+      ]
+    },
+    {
+      "name": "Felix Schneider",
+      "greenPoints": 150,
+      "personalPoints": 160,
+      "birthday": "01-07-1987",
+      "greenActions": [
+        {
+          "name": "Recycling sorted correctly",
+          "description": "Sorted recyclables correctly for the full week (paper, plastic, glass, metal).",
+          "points": 30,
+          "day": "14-12-2025"
+        }
+      ]
+    },
+    {
+      "name": "Lina Andersen",
+      "greenPoints": 130,
+      "personalPoints": 170,
+      "birthday": "02-08-1986"
+    },
+    {
+      "name": "Jacob Stein",
+      "greenPoints": 110,
+      "personalPoints": 150,
+      "birthday": "03-09-1985"
+    },
+    {
+      "name": "Sofia Morales",
+      "greenPoints": 200,
+      "personalPoints": 250,
+      "birthday": "04-10-1984"
+    },
+    {
+      "name": "Henry Collins",
+      "greenPoints": 90,
+      "personalPoints": 140,
+      "birthday": "05-11-1983"
+    },
+    {
+      "name": "Imani Okafor",
+      "greenPoints": 210,
+      "personalPoints": 260,
+      "birthday": "06-12-1982"
+    },
+    {
+      "name": "Viktor Petrov",
+      "greenPoints": 170,
+      "personalPoints": 220,
+      "birthday": "07-01-1981"
+    },
+    {
+      "name": "Clara Dubois",
+      "greenPoints": 150,
+      "personalPoints": 190,
+      "birthday": "08-02-1980"
+    },
+    {
+      "name": "Diego Ramirez",
+      "greenPoints": 160,
+      "personalPoints": 200,
+      "birthday": "09-03-1979"
+    },
+    {
+      "name": "Mei Lin",
+      "greenPoints": 180,
+      "personalPoints": 230,
+      "birthday": "10-04-1978"
+    },
+    {
+      "name": "Samuel Johnson",
+      "greenPoints": 140,
+      "personalPoints": 180,
+      "birthday": "11-05-1977"
+    },
+    {
+      "name": "Alex Johnson",
+      "greenPoints": 160,
+      "personalPoints": 210,
+      "birthday": "12-06-1976"
+    }
+  ],
+  "communalTasks": [
+    {
+      "name": "Recycling & Sorting",
+      "description": "Sort recyclables and manage compost bins.",
+      "points": 25,
+      "timeHours": 2,
+      "frequency": "daily",
+      "spots": 1,
+      "type": "maintenance"
+    },
+    {
+      "name": "Kitchen Deep Clean",
+      "description": "Wipe surfaces, clean appliances, and reset the communal kitchen.",
+      "points": 35,
+      "timeHours": 2.5,
+      "frequency": "weekly",
+      "spots": 2,
+      "type": "maintenance"
+    },
+    {
+      "name": "Community Breakfast",
+      "description": "Prepare breakfast for the early risers and volunteers.",
+      "points": 35,
+      "timeHours": 2,
+      "frequency": "daily",
+      "spots": 2,
+      "type": "food"
+    },
+    {
+      "name": "Garden Watering",
+      "description": "Water beds and seedlings, check soil moisture, refill rain barrels.",
+      "points": 18,
+      "timeHours": 1,
+      "frequency": "daily",
+      "spots": 3,
+      "type": "garden"
+    },
+    {
+      "name": "Greenhouse Tending",
+      "description": "Monitor temperature, water seedlings, and tidy greenhouse shelves.",
+      "points": 32,
+      "timeHours": 2,
+      "frequency": "weekly",
+      "spots": 2,
+      "type": "garden"
+    },
+    {
+      "name": "Herb Harvest",
+      "description": "Harvest herbs, bundle and label, and restock the drying rack.",
+      "points": 22,
+      "timeHours": 1.5,
+      "frequency": "weekly",
+      "spots": 2,
+      "type": "garden"
+    },
+    {
+      "name": "Workshop Tidy",
+      "description": "Organize tools, sweep floors, and reset workbenches.",
+      "points": 24,
+      "timeHours": 1.5,
+      "frequency": "weekly",
+      "spots": 2,
+      "type": "maintenance"
+    },
+    {
+      "name": "Shared Library Sorting",
+      "description": "Return books, label shelves, and make a small featured display.",
+      "points": 16,
+      "timeHours": 1,
+      "frequency": "weekly",
+      "spots": 1,
+      "type": "community"
+    },
+    {
+      "name": "Compost Turn",
+      "description": "Turn compost, check moisture levels, and add browns as needed.",
+      "points": 20,
+      "timeHours": 1,
+      "frequency": "weekly",
+      "spots": 2,
+      "type": "garden"
+    },
+    {
+      "name": "Trash Collecting",
+      "description": "Collect and sort litter around shared spaces and paths.",
+      "points": 20,
+      "timeHours": 1.5,
+      "frequency": "daily",
+      "spots": 2,
+      "type": "maintenance"
+    }
+  ],
+  "greenTasks": [
+    {
+      "name": "Ate vegan for a week",
+      "description": "Followed a fully vegan diet for 7 days (no meat, dairy, or eggs).",
+      "points": 80
+    },
+    {
+      "name": "Rode a bike instead of driving",
+      "description": "Used a bicycle for commuting/errands instead of a car for one week.",
+      "points": 60
+    },
+    {
+      "name": "Used public transport",
+      "description": "Chose bus/train over driving for daily commuting for one week.",
+      "points": 40
+    },
+    {
+      "name": "Carpooled",
+      "description": "Shared a car ride with others instead of driving alone for one week.",
+      "points": 35
+    },
+    {
+      "name": "Reusable bottle and cup",
+      "description": "Used a reusable water bottle and cup all week (no single-use bottles/cups).",
+      "points": 25
+    },
+    {
+      "name": "Recycling sorted correctly",
+      "description": "Sorted recyclables correctly for the full week (paper, plastic, glass, metal).",
+      "points": 30
+    },
+    {
+      "name": "Composted food waste",
+      "description": "Collected food scraps for composting instead of throwing them in general waste.",
+      "points": 35
+    },
+    {
+      "name": "Meat-free day",
+      "description": "Ate no meat for a full day (vegetarian meals only).",
+      "points": 15
+    },
+    {
+      "name": "Short shower week",
+      "description": "Kept showers under 5 minutes for the whole week.",
+      "points": 30
+    },
+    {
+      "name": "Energy saving week",
+      "description": "Reduced electricity use for a week (turned off lights, unplugged devices, avoided standby).",
+      "points": 45
+    }
+  ],
+  "scheduledCommunalTasks": [
+    {
+      "name": "Dinner Making",
+      "description": "Prepare a communal dinner using pantry and garden ingredients.",
+      "points": 50,
+      "timeHours": 3,
+      "frequency": "weekly",
+      "initialSpots": 1,
+      "type": "food",
+      "nextAvailableDate": "20-12-2025"
+    }
+  ],
+  "offers": [
+    {
+      "name": "Herb Bundle (Basil + Thyme)",
+      "by": "Sophia Rossi",
+      "description": "Aromatic herbs for cooking and tea.",
+      "points": 15,
+      "stock": 10,
+      "type": "goods"
+    },
+    {
+      "name": "Homemade Jam (Seasonal)",
+      "by": "Elena Petrova",
+      "description": "Small jar of seasonal fruit jam.",
+      "points": 30,
+      "stock": 4,
+      "type": "goods"
+    },
+    {
+      "name": "Bread Loaf (Sourdough)",
+      "by": "Leah Novak",
+      "description": "Fresh baked sourdough loaf.",
+      "points": 35,
+      "stock": 5,
+      "type": "goods"
+    },
+    {
+      "name": "Bike Tune-Up",
+      "by": "Marcus Reed",
+      "description": "Basic bike check: brakes, tire pressure, and chain lubrication.",
+      "points": 60,
+      "stock": 2,
+      "type": "service"
+    },
+    {
+      "name": "Guided Meditation",
+      "by": "Aisha Khan",
+      "description": "60-minute mindfulness session in the garden.",
+      "points": 45,
+      "stock": 3,
+      "type": "service"
+    },
+    {
+      "name": "Seedling Starter Pack",
+      "by": "Grace Huang",
+      "description": "A mix of seedlings ready to transplant (seasonal varieties).",
+      "points": 40,
+      "stock": 7,
+      "type": "goods"
+    },
+    {
+      "name": "Compost Consultation",
+      "by": "Omar Farouk",
+      "description": "Help diagnosing compost smells, moisture, and balance.",
+      "points": 35,
+      "stock": 4,
+      "type": "service"
+    }
+  ],
+  "requests": [
+    {
+      "name": "Bike repair",
+      "by": "Marcus Reed",
+      "description": "Need help replacing a tube and adjusting brakes.",
+      "points": 50,
+      "urgency": "medium",
+      "type": "service"
+    },
+    {
+      "name": "Help with shelving",
+      "by": "Jonas Lind",
+      "description": "Assistance mounting 2 small shelves in the shared library.",
+      "points": 35,
+      "urgency": "low",
+      "type": "service"
+    },
+    {
+      "name": "Spare jars",
+      "by": "Elena Petrova",
+      "description": "Looking for clean glass jars for preserving.",
+      "points": 20,
+      "urgency": "low",
+      "type": "goods"
+    },
+    {
+      "name": "Fresh lemons",
+      "by": "Tara Collins",
+      "description": "Need lemons for a community tea event.",
+      "points": 25,
+      "urgency": "medium",
+      "type": "goods"
+    },
+    {
+      "name": "Laptop troubleshooting",
+      "by": "Liam Walker",
+      "description": "Wi-Fi keeps dropping; need help diagnosing.",
+      "points": 40,
+      "urgency": "medium",
+      "type": "service"
+    },
+    {
+      "name": "Garden gloves",
+      "by": "Mia Patel",
+      "description": "Looking for an extra pair of durable gloves.",
+      "points": 15,
+      "urgency": "low",
+      "type": "goods"
+    },
+    {
+      "name": "Fix dripping tap",
+      "by": "Ben Wright",
+      "description": "Small leak in outdoor tap; likely needs washer replacement.",
+      "points": 45,
+      "urgency": "medium",
+      "type": "service"
+    },
+    {
+      "name": "Help moving planters",
+      "by": "Grace Huang",
+      "description": "Need 2 people to move heavy planters to sunnier area.",
+      "points": 30,
+      "urgency": "low",
+      "type": "service"
+    },
+    {
+      "name": "Computer fix",
+      "by": "Olivia Hayes",
+      "description": "My computer died right as we started the CloverVille Minecraft server and I need help fixing it ASAP!!",
+      "points": 100,
+      "urgency": "high",
+      "type": "service"
+    }
+  ],
+  "milestones": [
+    {
+      "name": "Pizza Party",
+      "description": "Community pizza night using garden produce.",
+      "points": 1000
+    },
+    {
+      "name": "Garden Expansion",
+      "description": "Expand raised beds and add drip irrigation.",
+      "points": 5000
+    },
+    {
+      "name": "Tool Library",
+      "description": "Organize a shared tool library with sign-out tracking.",
+      "points": 2250
+    },
+    {
+      "name": "Compost Mastery",
+      "description": "Free compost workshops and expert Q&A sessions.",
+      "points": 3500
+    },
+    {
+      "name": "Outside Piano",
+      "description": "Buy a piano for the outside common area",
+      "points": 8100
+    }
+  ]
+}

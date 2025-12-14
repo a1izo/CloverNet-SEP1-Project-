@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CloverNet Green Actions</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kalnia:wght@700&family=Kameron:wght@400;700&family=Lexend+Zetta:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/greenActions.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="img/Logo.png" alt="CloverNet Logo" class="logo">
+      <span class="brand-text">Clover<span class="brand-net">Net</span></span>
+    </div>
+    <nav aria-label="Primary">
+      <a href="Trades.html">trades</a>
+      <a href="CommunalTasks.html">tasks</a>
+      <a href="GreenActions.html">green actions</a>
+      <a href="index.html">home</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="green-hero" aria-label="Green actions hero">
+      <div class="green-hero-inner">
+        <div class="green-hero-copy">
+          <p>
+            Become inspired by<br>
+            others and their<br>
+            achievements.<br>
+            Participate. Build<br>
+            community together.
+          </p>
+        </div>
+
+        <div class="green-hero-stat" aria-label="Community stats">
+          <div class="green-hero-stat-meta">
+            <div class="green-hero-stat-value" id="heroMembersValue">42</div>
+            <div class="green-hero-stat-label">Members</div>
+          </div>
+          <div class="green-hero-stat-line" aria-hidden="true"></div>
+          <div class="green-hero-stat-meta">
+            <div class="green-hero-stat-value" id="heroActionsValue">0</div>
+            <div class="green-hero-stat-label">Actions</div>
+          </div>
+        </div>
+
+        <div class="green-hero-title" aria-hidden="true">
+          <div class="green-hero-word">GREEN</div>
+          <div class="green-hero-word--bottom">ACTIONS</div>
+        </div>
+
+        <img class="green-hero-bike" src="img/BIKE.png" alt="Bike" loading="lazy" />
+      </div>
+    </section>
+
+    <section class="green-content" aria-label="Green actions content">
+      <div class="green-content-inner">
+        <p id="greenActionsEmpty" class="green-actions-empty" hidden>No green actions recorded yet.</p>
+        <div id="greenActionsList" class="green-actions-list" aria-label="Green actions list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="custom-footer">
+    <div class="custom-footer-main">
+      <div class="custom-footer-left">
+        <div class="custom-footer-logo-block">
+          <img src="img/Logo.png" alt="CloverNet Logo" class="custom-footer-logo" />
+          <span class="custom-footer-brand-text">Clover<span class="custom-footer-brand-net">Net</span></span>
+        </div>
+        <div class="custom-footer-slogan">Connecting Sustainability<br>Through Technology</div>
+      </div>
+      <div class="custom-footer-actions">
+        <a href="About.html" class="custom-footer-btn">
+          <img src="img/UserIcon.png" alt="About Icon" class="custom-footer-icon" />
+          <span>About</span>
+        </a>
+        <a href="ContactUs.html" class="custom-footer-btn">
+          <img src="img/Icon.png" alt="Contact Icon" class="custom-footer-icon" />
+          <span>Contact</span>
+        </a>
+      </div>
+      <div class="custom-footer-divider"></div>
+      <div class="custom-footer-copyright">© 2025 CloverNet</div>
+    </div>
+  </footer>
+
+  <script src="scripts/communityData.js"></script>
+  <script src="scripts/greenActions.js"></script>
+</body>
+</html>
